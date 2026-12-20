@@ -6,67 +6,67 @@ export default function Home() {
           <span className="brand-mark">Q</span>
           QUIET MODE <span className="brand-slash">/</span> B.CYBER
         </a>
-        <span className="nav-note"><span className="live-dot" /> A NOTE TO ASPIRANTS</span>
+        <span className="nav-note"><span className="live-dot" /> TO THE 2027 ASPIRANTS</span>
       </nav>
 
       <section className="hero">
         <div className="hero-grid" aria-hidden="true" />
         <div className="hero-content">
-          <div className="eyebrow"><span className="eyebrow-line" /> A REMINDER WORTH KEEPING</div>
+          <div className="eyebrow"><span className="eyebrow-line" /> A NOTE BEFORE YOU SHARE</div>
           <h1>Keep it<br />to yourself.<br /><em>Stay focused.</em></h1>
 
           <p className="hero-copy">
-            If B.Cyber at an IIT is your goal, or you are building your skills in cybersecurity, be thoughtful about what you reveal. You do not need to publish every discovery, preparation detail, project, or step you take just because others are sharing theirs.
+            If you are aiming for B.Cyber at an IIT in 2027, remember that the people around you may be preparing for the very same opportunity. Be thoughtful about how much you reveal about your preparation, your knowledge, and how deeply you are exploring cybersecurity.
           </p>
 
-          <h2>Keep your preparation private.</h2>
+          <h2>You don't have to share everything you learn.</h2>
           <p className="hero-copy">
-            You do not have to announce every topic you have learned, every lab you have completed, or how far you are through a course. Think twice before posting your study schedule, learning roadmap, notes, private bookmarks, resource lists, practice routine, or the exact sequence you are following to build your skills.
+            It is natural to get excited when you discover something interesting in cybersecurity. Maybe you understand a concept that once seemed impossible, find a brilliant resource, build something, solve a difficult problem, or discover an area you want to explore next. You may feel like sharing all of it in the group. But pause for a moment before turning every discovery into an update.
           </p>
           <p className="hero-copy">
-            Be thoughtful about revealing what you have figured out in cryptography, web and API security, networking, Linux, reverse engineering, digital forensics, or OSINT. The same goes for your project plans, research ideas, scripts, tooling, and the weaknesses or gaps you are currently working to fix.
-          </p>
-
-          <h2>Be careful with CTFs.</h2>
-          <p className="hero-copy">
-            A CTF is a place to learn, experiment, and test your problem-solving. But posting a live challenge's flag, an unreleased solution, detailed hints, the intended exploit path, or a complete write-up while the event is running can take away the work from other participants. Even after an event, consider what you are revealing about your own approach and what is still useful to keep private.
-          </p>
-          <p className="hero-copy">
-            Avoid turning every challenge into a real-time feed: which category you are solving, what you have already found, where you are stuck, which vulnerability you suspect, what payload worked, or how close your team is to the next solve. A small detail can be enough for someone else to skip the investigation and reproduce your progress.
+            You do not need to list every topic you have covered, every tool you have tried, every project you are planning, or every skill you are developing. You do not have to reveal how much you already know about programming, Linux, networking, cryptography, web security, reverse engineering, or any other area of cybersecurity. Your resources, learning path, personal notes, and preparation strategy do not need to become public updates either.
           </p>
 
-          <h2>Why does sharing matter?</h2>
+          <h2>Think about what it does to the competition.</h2>
           <p className="hero-copy">
-            Cybersecurity rewards practical skill, curiosity, persistence, and the ability to investigate unfamiliar problems. When you openly share every resource, technique, discovery, project direction, and solution, other people can use your work as a shortcut. They can copy your learning path, avoid the dead ends you encountered, reproduce your results, and arrive at the same insight without doing the same exploration.
+            Imagine an aspirant who is just beginning to explore B.Cyber. They see someone in the group talking about advanced security concepts, interesting tools, multiple projects, certifications, or a long list of things they have already learned. That person might feel behind, start worrying that their current preparation is not enough, and push themselves to learn far more just to keep up.
           </p>
           <p className="hero-copy">
-            That does not mean you should stop learning in public or never publish anything. It means you should choose what, when, and how to share. A polished write-up after a CTF has ended is different from leaking a live solution. A public project is different from exposing unfinished research or every detail of your next move.
-          </p>
-
-          <h2>Not even your closest friend?</h2>
-          <p className="hero-copy">
-            You can collaborate, help your friends, and be part of the cybersecurity community without giving everyone a live feed of your progress. You do not owe anyone your current skill level, exact learning plan, private notes, project roadmap, CTF discoveries, or every technique you have worked out. Share because you choose to — not because a group expects you to prove how much you know.
+            Now imagine dozens of people doing this repeatedly. One person's update becomes another person's new target. Someone discovers a resource, others rush to use it. Someone mentions a skill, others feel they need to learn it too. People start comparing themselves, expanding their preparation, and working harder because they believe everyone else is already far ahead.
           </p>
           <p className="hero-copy">
-            I’m a dropper, and I know how it feels to look back and wonder whether revealing too much made my own competition harder. I would rather other aspirants think carefully before making the same mistake.
+            That is how unnecessary sharing can raise the pressure across the whole group. You may not be directly competing with every person in the chat today, but you are all interested in a limited number of seats. There is no reason to turn every personal discovery into a new benchmark for everyone else.
           </p>
 
-          <h2>Stay ethical. Stay private.</h2>
+          <h2>Your progress is not a group announcement.</h2>
           <p className="hero-copy">
-            This is not a call to mislead people, sabotage competitors, hoard public admission information, violate CTF rules, or hide security issues that should be responsibly disclosed. Never expose real systems, private data, credentials, or someone else's work. Respect event rules, responsible-disclosure timelines, teammates, and the people whose systems you study.
+            Be careful about sharing your exact preparation status, how many hours you spend learning, what you have completed, how quickly you are progressing, what you are confident in, and what you are struggling with. The same applies to your future plans, project ideas, certifications you are targeting, and the extra work you are doing beyond the usual preparation.
           </p>
           <p className="hero-copy">
-            Share public, verified information about B.Cyber programmes and selection processes responsibly. Publish CTF write-ups when the event permits it. Help beginners when you can. Just remember that being helpful does not require broadcasting every personal milestone, unfinished idea, or hard-earned discovery in real time.
+            You can be genuinely interested in cybersecurity without constantly demonstrating how much you know. You can build projects without announcing every stage. You can explore a new field without making everyone feel they need to explore it immediately. Let your learning be meaningful to you, not a competition scoreboard for the group.
+          </p>
+
+          <h2>This is not about hiding useful information.</h2>
+          <p className="hero-copy">
+            The group exists to help aspirants. Ask questions, learn from the IIT students who are mentoring you, and share information that genuinely helps everyone understand the programme and its selection process. Do not hide official information, mislead anyone, or refuse reasonable help just to gain an advantage.
+          </p>
+          <p className="hero-copy">
+            There is a difference between sharing something useful and oversharing every detail of your personal cybersecurity journey. You can contribute without revealing every resource you found, every concept you mastered, every project you are working on, or every direction you plan to pursue. Be helpful, but be intentional.
+          </p>
+
+          <h2>A personal reminder.</h2>
+          <p className="hero-copy">
+            I'm a dropper, and I have thought about how sharing too much can affect the competition around you. I do not want to look back and feel that I made my own path harder by giving away every detail of what I was learning and planning. I am writing this because I would rather other 2027 aspirants think about it before doing the same.
           </p>
 
           <div className="note-callout">
-            Your learning is yours. Your research is yours. Your next move does not need an announcement.
+            You don't need to prove how much you know. Learn quietly, prepare seriously, and let your work speak when the time comes.
           </div>
         </div>
         <div className="hero-stamp"><span>FOCUS</span><span>IN</span><span>SILENCE</span></div>
       </section>
 
-      <div className="bottom-line"><span>QUIET MODE / B.CYBER</span><span>NOT AN OFFICIAL IIT RESOURCE</span></div>
+      <div className="bottom-line"><span>QUIET MODE / B.CYBER 2027</span><span>AN ASPIRANT'S PERSONAL NOTE</span></div>
     </main>
   );
 }
