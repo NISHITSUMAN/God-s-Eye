@@ -54,9 +54,23 @@ export default function Home() {
             There is a difference between sharing something useful and oversharing every detail of your personal cybersecurity journey. You can contribute without revealing every resource you found, every concept you mastered, every project you are working on, or every direction you plan to pursue. Be helpful, but be intentional.
           </p>
 
-          <h2>A personal reminder.</h2>
+          <h2>A related idea: social comparison.</h2>
           <p className="hero-copy">
-            I'm a dropper, and I have thought about how sharing too much can affect the competition around you. I do not want to look back and feel that I made my own path harder by giving away every detail of what I was learning and planning. I am writing this because I would rather other 2027 aspirants think about it before doing the same.
+            This TEDx talk explores how comparing ourselves with other people can shape our decisions, opinions, and confidence. It is not about B.Cyber or admissions, but it connects to the pressure that can build when people constantly see what everyone else is doing.
+          </p>
+          <div style={{ position: "relative", width: "100%", aspectRatio: "16 / 9", overflow: "hidden", borderRadius: "12px", background: "#111" }}>
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/975s6v0ub0Q"
+              title="Why Comparing Yourself to Others is a Problem | Julia Kozieja | TEDx"
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+              style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }}
+            />
+          </div>
+          <p className="hero-copy">
+            <a href="https://www.youtube.com/watch?v=975s6v0ub0Q" target="_blank" rel="noreferrer">Watch on YouTube</a>
           </p>
 
           <div className="note-callout">
