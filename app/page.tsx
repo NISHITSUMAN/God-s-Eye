@@ -54,14 +54,14 @@ export default function Home() {
             There is a difference between sharing something useful and oversharing every detail of your personal cybersecurity journey. You can contribute without revealing every resource you found, every concept you mastered, every project you are working on, or every direction you plan to pursue. Be helpful, but be intentional.
           </p>
 
-          <h2>A related idea: social comparison.</h2>
+          <h2>Why seeing others compete can make us compete harder.</h2>
           <p className="hero-copy">
-            This TEDx talk explores how comparing ourselves with other people can shape our decisions, opinions, and confidence. It is not about B.Cyber or admissions, but it connects to the pressure that can build when people constantly see what everyone else is doing.
+            In this American Psychological Association conversation, competition researcher Dr. Stephen Garcia explains how people compare themselves with peers, and how the situation around us can make competitive behaviour stronger. It is not about IIT admissions or cybersecurity specifically; it explains the psychology behind the pressure this note is talking about.
           </p>
           <div style={{ position: "relative", width: "100%", aspectRatio: "16 / 9", overflow: "hidden", borderRadius: "12px", background: "#111" }}>
             <iframe
-              src="https://www.youtube-nocookie.com/embed/975s6v0ub0Q"
-              title="Why Comparing Yourself to Others is a Problem | Julia Kozieja | TEDx"
+              src="https://www.youtube-nocookie.com/embed/GF1sWdFeB34"
+              title="How competition drives our behavior | Stephen Garcia, PhD | American Psychological Association"
               loading="lazy"
               referrerPolicy="strict-origin-when-cross-origin"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -70,7 +70,7 @@ export default function Home() {
             />
           </div>
           <p className="hero-copy">
-            <a href="https://www.youtube.com/watch?v=975s6v0ub0Q" target="_blank" rel="noreferrer">Watch on YouTube</a>
+            <a href="https://www.youtube.com/watch?v=GF1sWdFeB34" target="_blank" rel="noreferrer">Watch on YouTube · American Psychological Association</a>
           </p>
 
           <div className="note-callout">
