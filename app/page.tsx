@@ -56,7 +56,7 @@ export default function Home() {
 
           <h2>Why seeing others compete can make us compete harder.</h2>
           <p className="hero-copy">
-            In this American Psychological Association conversation, competition researcher Dr. Stephen Garcia explains how people compare themselves with peers, and how the situation around us can make competitive behaviour stronger. It is not about IIT admissions or cybersecurity specifically; it explains the psychology behind the pressure this note is talking about.
+            Please take a few minutes to watch this video. In this American Psychological Association conversation, competition researcher Dr. Stephen Garcia explains how people compare themselves with peers, and how the situation around us can make competitive behaviour stronger. It is not about IIT admissions or cybersecurity specifically; it explains the psychology behind the pressure this note is talking about.
           </p>
           <div style={{ position: "relative", width: "100%", aspectRatio: "16 / 9", overflow: "hidden", borderRadius: "12px", background: "#111" }}>
             <iframe
